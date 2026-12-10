@@ -1,6 +1,6 @@
 # 🧘 Daily Yoga AI Agent (Free & Cross-Platform)
 
-An open-source, **100% free AI Yoga & Mobility Coach** that creates safe, step-by-step Yoga routines with pose illustrations tailored for **any age** (Kids, Teens, Adults, Seniors, and Chair-Assisted Care).
+An open-source, **100% free AI Yoga & Mobility Coach** that creates general, step-by-step Yoga routines with pose illustrations tailored for **different age groups** (Kids, Teens, Adults, Seniors, and Chair-Assisted Care).
 
 Designed so **non-technical users** can download and run it in a browser with **zero coding and zero terminal setup**.
 
@@ -20,3 +20,6 @@ Designed so **non-technical users** can download and run it in a browser with **
    - **Mac:** Double-click `Start-Yoga-Agent-Mac.command` *(if macOS asks for permission the first time, right-click → **Open**)*
    - **Linux:** Run `./start-yoga-agent-linux.sh`
 4. Your web browser will automatically open the Yoga Coach app!
+
+## Safety and privacy
+This is a general wellness tool, not medical advice or a clinically validated exercise prescription. AI-generated illustrations may be inaccurate. Stop if you experience pain, dizziness or discomfort; seek professional guidance for injuries, pregnancy, medical conditions or mobility limitations. Children should practice with appropriate adult supervision. Optional online AI and image features may transmit inputs to external services. Offline functionality and online provider availability differ.
